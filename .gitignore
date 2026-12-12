@@ -1,0 +1,10 @@
+config.ini
+*.db
+*.db-journal
+data/
+__pycache__/
+*.pyc
+flows*.json
+flows_cred*.json
+.env
+node_modules/

@@ -1,0 +1,9 @@
+user ws01-sensor
+topic write weather/ws01/#
+
+user nodered
+topic read weather/ws01/#
+topic write weather/ws01/forecast
+
+user viewer
+topic read weather/#

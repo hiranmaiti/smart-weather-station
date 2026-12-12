@@ -1,0 +1,14 @@
+[Unit]
+Description=Smart Weather Station sensor service
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+User=comitup
+WorkingDirectory=/home/comitup/weather-station/sensor
+ExecStart=/usr/bin/python3 /home/comitup/weather-station/sensor/weather_station.py --config /home/comitup/weather-station/sensor/config.ini
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
